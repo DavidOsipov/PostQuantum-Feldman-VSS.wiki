@@ -9,7 +9,7 @@
 3.  **Chen, X., & Lindell, Y. (2024). Fast Actively Secure Multi-Party Computation with Dishonest Majority.**
     *   *Description:* The Feldman's VSS was improved using this paper.
 
-4.   **Baghery, K., Khazaei, S., & Sadeghi, A. R. (2025). A Unified Framework for Verifiable Secret Sharing**
+4.   **Baghery, K., Khazaei, S., & Sadeghi, A. R. (2025). A Unified Framework for Verifiable Secret Sharing.**
     *   *Description:* This paper describes a unified framework of VSS schemes, which was used to improve the basic Feldman's VSS.
 
 5.  **Gennaro, R., Ishai, Y., Kushilevitz, E., & Rabin, T. (2007). The round complexity of verifiable secret sharing and secure multicast.** *In Proceedings of the thirty-ninth annual ACM symposium on Theory of computing*, pp. 580-589.
