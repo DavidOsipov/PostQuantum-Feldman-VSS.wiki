@@ -1,4 +1,4 @@
-# These sources inspired creation of the script
+## These sources inspired creation of the script
 
 1.  **Feldman, P. (1987). A Practical Scheme for Non-interactive Verifiable Secret Sharing.** *In 28th Annual Symposium on Foundations of Computer Science (FOCS)*, pp. 427-437. IEEE.
     *   *Description:* This is the original paper introducing Feldman's VSS scheme. It's fundamental to understanding the basic concept of verifiable secret sharing.
