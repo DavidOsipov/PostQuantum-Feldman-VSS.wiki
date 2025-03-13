@@ -9,17 +9,17 @@
 3.  **Chen, X., & Lindell, Y. (2024). Fast Actively Secure Multi-Party Computation with Dishonest Majority.**
     *   *Description:* The Feldman's VSS was improved using this paper.
 
-5.   **Baghery, K., Khazaei, S., & Sadeghi, A. R. (2025). A Unified Framework for Verifiable Secret Sharing**
+4.   **Baghery, K., Khazaei, S., & Sadeghi, A. R. (2025). A Unified Framework for Verifiable Secret Sharing**
     *  *Description:* This paper describes a unified framework of VSS schemes, which was used to improve the basic Feldman's VSS.
 
-6.  **Gennaro, R., Ishai, Y., Kushilevitz, E., & Rabin, T. (2007). The round complexity of verifiable secret sharing and secure multicast.** *In Proceedings of the thirty-ninth annual ACM symposium on Theory of computing*, pp. 580-589.
+5.  **Gennaro, R., Ishai, Y., Kushilevitz, E., & Rabin, T. (2007). The round complexity of verifiable secret sharing and secure multicast.** *In Proceedings of the thirty-ninth annual ACM symposium on Theory of computing*, pp. 580-589.
     *   *Description:* This paper explores the round complexity of VSS, which is relevant to the efficiency of the share refreshing and other protocols.
 
-7.  **Cramer, R., Damgård, I., & Nielsen, J. B. (2015). Secure Multiparty Computation and Secret Sharing.** Cambridge University Press.
+6.  **Cramer, R., Damgård, I., & Nielsen, J. B. (2015). Secure Multiparty Computation and Secret Sharing.** Cambridge University Press.
     *   *Description:* This book provides a comprehensive treatment of secure multiparty computation and secret sharing, including VSS.
 
-8.  **National Institute of Standards and Technology (NIST). (2013). Recommendation for Applications Using Approved Hash Algorithms.** *NIST Special Publication 800-107 Revision 1*.
+7.  **National Institute of Standards and Technology (NIST). (2013). Recommendation for Applications Using Approved Hash Algorithms.** *NIST Special Publication 800-107 Revision 1*.
     *   *Description:* This NIST publication provides guidance on using approved hash algorithms, relevant to the script's use of BLAKE3 and SHA3-256.
 
-9.  **National Institute of Standards and Technology (NIST). (2020). Recommendation for Pair-Wise Key Establishment Schemes Using Discrete Logarithm Cryptography** *NIST Special Publication 800-56A, Revision 3*.
+8.  **National Institute of Standards and Technology (NIST). (2020). Recommendation for Pair-Wise Key Establishment Schemes Using Discrete Logarithm Cryptography** *NIST Special Publication 800-56A, Revision 3*.
     *  *Description:* This relates to the cyclic group.
