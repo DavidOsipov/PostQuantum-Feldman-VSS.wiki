@@ -23,11 +23,3 @@
 
 9.  **National Institute of Standards and Technology (NIST). (2020). Recommendation for Pair-Wise Key Establishment Schemes Using Discrete Logarithm Cryptography** *NIST Special Publication 800-56A, Revision 3*.
     *  *Description:* This relates to the cyclic group.
-
-10. **Bernstein, D. J. (2008). Curve25519: new Diffie-Hellman speed records.** *In International Workshop on Public Key Cryptography*, pp. 207-228. Springer, Berlin, Heidelberg.
-        *   *Description:* This is a foundational paper on Curve25519, which is relevant if a user chooses to integrate with a Pedersen VSS implementation using this curve.
-
-11. **Fischlin, M. (2005). The Cramer-Shoup undeniable signature scheme revisited.** *In International Workshop on Public Key Cryptography*, pp. 198-216. Springer, Berlin, Heidelberg.
-      *  *Description:* This paper, while not directly related to VSS, is relevant because Fischlin's work on undeniable signatures and the "Fischlin transform" is referenced in the context of building zero-knowledge proofs (as mentioned in the "2024-031.txt" excerpts).
-
-12. **Cramer, R., & Shoup, V. (2003). Signature schemes based on the strong RSA assumption.** *ACM Transactions on Information and System Security (TISSEC)*, 3(3), 1
