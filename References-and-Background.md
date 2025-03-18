@@ -23,3 +23,5 @@
 
 8.  **National Institute of Standards and Technology (NIST). (2020). Recommendation for Pair-Wise Key Establishment Schemes Using Discrete Logarithm Cryptography** *NIST Special Publication 800-56A, Revision 3*.
     *  *Description:* This relates to the cyclic group.
+9. **Kivinen, T. & Kojo, M. (2003). More Modular Exponential (MODP) Diffie-Hellman groups for Internet Key Exchange (IKE). RFC 3526.** [Link](https://datatracker.ietf.org/doc/html/rfc3526).  
+    *  *Description:* This RFC provides the safe prime values used in the library's default configuration for 3072, 4096, 6144, and 8192-bit groups.
